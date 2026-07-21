@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luxe & Co. Salon | Premium Hair & Beauty Services</title>
+    <!-- Tailwind CSS CDN for styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        salonGold: '#D4AF37',
+                        salonDark: '#1C1C1C',
+                        salonLight: '#FBF9F6',
+                        salonGray: '#7E7E7E'
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body class="bg-salonLight text-salonDark font-sans selection:bg-salonGold selection:text-white">
+
+    <!-- Header / Navigation -->
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-serif font-semibold tracking-wider text-salonDark">
+                LUXE <span class="text-salonGold">&</span> CO.
+            </a>
+            <nav class="hidden md:flex space-x-8 text-sm font-medium tracking-wide">
+                <a href="#about" class="hover:text-salonGold transition-colors">About Us</a>
+                <a href="#services" class="hover:text-salonGold transition-colors">Services</a>
+                <a href="#stylists" class="hover:text-salonGold transition-colors">Our Stylists</a>
+                <a href="#contact" class="hover:text-salonGold transition-colors">Hours & Location</a>
+            </nav>
+            <a href="#booking" class="bg-salonDark hover:bg-salonGold text-white hover:text-salonDark px-6 py-2.5 rounded-full text-xs font-semibold uppercase tracking-wider transition-all duration-300">
+                Book Appointment
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative bg-salonDark text-white py-24 md:py-36 overflow-hidden">
+        <div class="absolute inset-0 opacity-20">
+            <!-- Background pattern or placeholder fallback image -->
+            <div class="w-full h-full bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&q=80&w=1600');"></div>
+        </div>
+        <div class="relative max-w-5xl mx-auto px-6 text-center">
+            <span class="text-salonGold text-xs uppercase tracking-widest font-semibold block mb-4">Welcome to Premium Self-Care</span>
+            <h1 class="font-serif text-4xl md:text-6xl lg:text-7xl mb-6 leading-tight">Elevate Your Natural <br><span class="italic text-salonGold">Beauty & Confidence</span></h1>
+            <p class="text-gray-300 max-w-xl mx-auto text-sm md:text-base leading-relaxed mb-10">
+                Experience exceptional hair, skin, and nail treatments tailored specifically to you by our elite stylists in a relaxing sanctuary.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#booking" class="bg-salonGold hover:bg-white text-salonDark px-8 py-3.5 rounded-full text-sm font-semibold uppercase tracking-wider transition-all duration-300">
+                    Secure an Appointment
+                </a>
+                <a href="#services" class="border border-white/30 hover:border-white hover:bg-white/10 px-8 py-3.5 rounded-full text-sm font-semibold uppercase tracking-wider transition-all duration-300">
+                    Explore Services
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+        <div class="relative">
+            <img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&q=80&w=800" alt="Salon Interior" class="rounded-2xl shadow-xl w-full object-cover h-[450px]">
+            <div class="absolute -bottom-6 -right-6 bg-salonGold text-salonDark p-6 rounded-2xl hidden lg:block max-w-[240px]">
+                <p class="font-serif text-3xl font-bold">10+</p>
+                <p class="text-xs font-semibold uppercase tracking-wider mt-1">Years of Crafting Gorgeous Looks</p>
+            </div>
+        </div>
+        <div class="space-y-6">
+            <span class="text-salonGold text-xs uppercase tracking-widest font-semibold">Our Philosophy</span>
+            <h2 class="font-serif text-3xl md:text-4xl text-salonDark leading-tight">Artistic Care & Luxurious Comfort Meet</h2>
+            <p class="text-salonGray leading-relaxed text-sm md:text-base">
+                At Luxe & Co., we believe a salon visit should be more than just a quick chore. Our dedicated professionals focus on highly detailed techniques, safe organic products, and personalized consultations to ensure your hair and body feel renewed.
+            </p>
+            <div class="grid grid-cols-2 gap-6 pt-4">
+                <div>
+                    <h4 class="font-serif text-lg font-semibold text-salonDark">Top-tier Products</h4>
+                    <p class="text-xs text-salonGray mt-1">Cruelty-free, premium hair care brands and organic skincare.</p>
+                </div>
+                <div>
+                    <h4 class="font-serif text-lg font-semibold text-salonDark">Expert Team</h4>
+                    <p class="text-xs text-salonGray mt-1">Certified professionals with continuous global training.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services & Pricing Section -->
+    <section id="services" class="bg-white py-20 border-y border-gray-100">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center max-w-xl mx-auto mb-16">
+                <span class="text-salonGold text-xs uppercase tracking-widest font-semibold">Menu & Rates</span>
+                <h2 class="font-serif text-3xl md:text-4xl text-salonDark mt-2">Our Signature Services</h2>
+                <p class="text-salonGray text-sm mt-3">We use only premium, organic, and dermatologist-tested solutions for every service.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12">
+                <!-- Hair Care -->
+                <div class="space-y-6">
+                    <h3 class="font-serif text-2xl border-b border-gray-100 pb-3 flex items-center gap-3">
+                        <i class="fa-solid font-light fa-scissors text-salonGold text-lg"></i> Hair Care & Styling
+                    </h3>
+                    <div class="space-y-4">
+                        <div class="flex justify-between items-end">
+                            <div>
+                                <h4 class="font-semibold text-salonDark">Precision Cut & Style</h4>
+                                <p class="text-xs text-salonGray mt-1">Consultation, relaxing wash, cut, and custom blow-dry.</p>
+                            </div>
+                            <span class="font-serif text-lg text-salonGold">$50</span>
+                        </div>
+                        <div class="flex justify-between items-end">
+                            <div>
+                                <h4 class="font-semibold text-salonDark">Balayage / Custom Highlights</h4>
+                                <p class="text-xs text-salonGray mt-1">Hand-painted soft highlights for seamless dimension.</p>
+                            </div>
+                            <span class="font-serif text-lg text-salonGold">$120</span>
+                        </div>
+                        <div class="flex justify-between items-end">
+                            <div>
+                                <h4 class="font-semibold text-salonDark">Signature Blowout</h4>
+                                <p class="text-xs text-salonGray mt-1">Classic, volume-rich blow dry lasting up to 3 days.</p>
+                            </div>
+                            <span class="font-serif text-lg text-salonGold">$40</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Skincare & Nails -->
+                <div class="space-y-6">
+                    <h3 class="font-serif text-2xl border-b border-gray-100 pb-3 flex items-center gap-3">
+                        <i class="fa-solid fa-sparkles text-salonGold text-lg"></i> Spa & Skincare
+                    </h3>
+                    <div class="space-y-4">
+                        <div class="flex justify-between items-end">
+                            <div>
+                                <h4 class="font-semibold text-salonDark">Glow & Radiance Facial</h4>
+                                <p class="text-xs text-salonGray mt-1">Exfoliation, massage, and deep hydration mask.</p>
+                            </div>
+                            <span class="font-serif text-lg text-salonGold">$80</span>
+                        </div>
+                        <div class="flex justify-between items-end">
+                            <div>
+                                <h4 class="font-semibold text-salonDark">Signature Gel Manicure</h4>
+                                <p class="text-xs text-salonGray mt-1">Nail shaping, cuticle care, and long-lasting gel application.</p>
+                            </div>
+                            <span class="font-serif text-lg text-salonGold">$45</span>
+                        </div>
+                        <div class="flex justify-between items-end">
+                            <div>
+                                <h4 class="font-semibold text-salonDark">Paraffin Deluxe Pedicure</h4>
+                                <p class="text-xs text-salonGray mt-1">Relaxing warm water soak, scrub, and massage.</p>
+                            </div>
+                            <span class="font-serif text-lg text-salonGold">$55</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Advance Booking Section -->
+    <section id="booking" class="py-20 bg-salonLight">
+        <div class="max-w-4xl mx-auto px-6">
+            <div class="bg-white rounded-3xl shadow-xl p-8 md:p-12 border border-gray-100">
+                <div class="text-center mb-10">
+                    <span class="text-salonGold text-xs uppercase tracking-widest font-semibold">Reserve Your Spot</span>
+                    <h2 class="font-serif text-3xl text-salonDark mt-2">Advance Appointment Booking</h2>
+                    <p class="text-salonGray text-xs md:text-sm mt-2">Select your desired options below to instantly calculate your estimate and secure a seat.</p>
+                </div>
+
+                <form id="appointmentForm" class="space-y-6">
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <!-- Full Name -->
+                        <div>
+                            <label for="fullName" class="block text-xs font-semibold uppercase tracking-wider text-salonDark mb-2">Full Name</label>
+                            <input type="text" id="fullName" required class="w-full bg-salonLight border border-gray-200 rounded-lg px-4 py-3 text-sm focus:outline-none focus:border-salonGold" placeholder="John Doe">
+                        </div>
+                        <!-- Phone Number -->
+                        <div>
+                            <label for="phone" class="block text-xs font-semibold uppercase tracking-wider text-salonDark mb-2">Phone Number</label>
+                            <input type="tel" id="phone" required class="w-full bg-salonLight border border-gray-200 rounded-lg px-4 py-3 text-sm focus:outline-none focus:border-salonGold" placeholder="(555) 000-0000">
+                        </div>
+                    </div>
+
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <!-- Email Address -->
+                        <div>
+                            <label for="email" class="block text-xs font-semibold uppercase tracking-wider text-salonDark mb-2">Email Address</label>
+                            <input type="email" id="email" required class="w-full bg-salonLight border border-gray-200 rounded-lg px-4 py-3 text-sm focus:outline-none focus:border-salonGold" placeholder="john@example.com">
+                        </div>
+                        <!-- Service Select -->
+                        <div>
+                            <label for="service" class="block text-xs font-semibold uppercase tracking-wider text-salonDark mb-2">Choose Service</label>
+                            <select id="service" required class="w-full bg-salonLight border border-gray-200 rounded-lg px-4 py-3 text-sm focus:outline-none focus:border-salonGold">
+                                <option value="" disabled selected>Select a Service</option>
+                                <option value="cut" data-price="50">Precision Cut & Style - $50</option>
+                                <option value="highlights" data-price="120">Balayage / Highlights - $120</option>
+                                <option value="blowout" data-price="40">Signature Blowout - $40</option>
+                                <option value="facial" data-price="80">Glow & Radiance Facial - $80</option>
+                                <option value="manicure" data-price="45">Signature Gel Manicure - $45</option>
+                                <option value="pedicure" data-price="55">Paraffin Deluxe Pedicure - $55</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="grid md:grid-cols-3 gap-6">
+                        <!-- Stylist Select -->
+                        <div>
+                            <label for="stylist" class="block text-xs font-semibold uppercase tracking-wider text-salonDark mb-2">Choose Stylist</label>
+                            <select id="stylist" required class="w-full bg-salonLight border border-gray-200 rounded-lg px-4 py-3 text-sm focus:outline-none focus:border-salonGold">
+                                <option value="" disabled selected>Select Professional</option>
+                                <option value="any">Any Available Stylist</option>
+                                <option value="sarah">Sarah (Senior Hair Stylist)</option>
+                                <option value="michael">Michael (Color Specialist)</option>
+                                <option value="elena">Elena (Nail & Skincare Expert)</option>
+                            </select>
+                        </div>
+                        <!-- Date -->
+                        <div>
+                            <label for="date" class="block text-xs font-semibold uppercase tracking-wider text-salonDark mb-2">Preferred Date</label>
+                            <input type="date" id="date" required class="w-full bg-salonLight border border-gray-200 rounded-lg px-4 py-3 text-sm focus:outline-none focus:border-salonGold">
+                        </div>
+                        <!-- Time -->
+                        <div>
+                            <label for="time" class="block text-xs font-semibold uppercase tracking-wider text-salonDark mb-2">Preferred Time</label>
+                            <select id="time" required class="w-full bg-salonLight border border-gray-200 rounded-lg px-4 py-3 text-sm focus:outline-none focus:border-salonGold">
+                                <option value="" disabled selected>Select Time</option>
+                                <option value="09:00">09:00 AM</option>
+                                <option value="10:30">10:30 AM</option>
+                                <option value="12:00">12:00 PM</option>
+                                <option value="01:30">01:30 PM</option>
+                                <option value="03:00">03:00 PM</option>
+                                <option value="04:30">04:30 PM</option>
+                                <option value="06:00">06:00 PM</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Dynamic Cost Estimator UI -->
+                    <div class="bg-salonLight p-4 rounded-xl flex justify-between items-center border border-dashed border-gray-200">
+                        <span class="text-xs font-semibold uppercase tracking-wider text-salonGray">Estimated Total Due at Salon:</span>
+                        <span id="priceDisplay" class="font-serif text-2xl font-bold text-salonGold">$0.00</span>
+                    </div>
+
+                    <button type="submit" class="w-full bg-salonDark hover:bg-salonGold text-white hover:text-salonDark py-4 rounded-xl text-xs font-semibold uppercase tracking-widest transition-all duration-300">
+                        Confirm & Reserve Booking
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stylist Section -->
+    <section id="stylists" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center max-w-xl mx-auto mb-16">
+                <span class="text-salonGold text-xs uppercase tracking-widest font-semibold">Our Artisans</span>
+                <h2 class="font-serif text-3xl md:text-4xl text-salonDark mt-2">Meet Our Specialists</h2>
+                <p class="text-salonGray text-sm mt-3">Passionate professionals committed to understanding and detailing your personal style.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Stylist 1 -->
+                <div class="group relative overflow-hidden rounded-2xl bg-salonLight border border-gray-100">
+                    <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=600" alt="Sarah" class="w-full h-80 object-cover group-hover:scale-105 transition-transform duration-500">
+                    <div class="p-6">
+                        <h4 class="font-serif text-xl font-bold">Sarah Jenkins</h4>
+                        <span class="text-xs text-salonGold uppercase font-semibold tracking-wider">Senior Hair Stylist</span>
+                        <p class="text-xs text-salonGray mt-2">With 8 years of experience, Sarah specializes in custom precision cuts and texturized bob stylings.</p>
+                    </div>
+                </div>
+
+                <!-- Stylist 2 -->
+                <div class="group relative overflow-hidden rounded-2xl bg-salonLight border border-gray-100">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=600" alt="Michael" class="w-full h-80 object-cover group-hover:scale-105 transition-transform duration-500">
+                    <div class="p-6">
+                        <h4 class="font-serif text-xl font-bold">Michael Vance</h4>
+                        <span class="text-xs text-salonGold uppercase font-semibold tracking-wider">Color Specialist</span>
+                        <p class="text-xs text-salonGray mt-2">Michael is highly trained in Balayage, pastel applications, and corrective styling.</p>
+                    </div>
+                </div>
+
+                <!-- Stylist 3 -->
+                <div class="group relative overflow-hidden rounded-2xl bg-salonLight border border-gray-100">
+                    <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=80&w=600" alt="Elena" class="w-full h-80 object-cover group-hover:scale-105 transition-transform duration-500">
+                    <div class="p-6">
+                        <h4 class="font-serif text-xl font-bold">Elena Rostova</h4>
+                        <span class="text-xs text-salonGold uppercase font-semibold tracking-wider">Skincare & Nails</span>
+                        <p class="text-xs text-salonGray mt-2">Certified medical aesthetician dedicated to relaxing skin and nail care routines.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hours, Map & Contact Info Section -->
+    <section id="contact" class="py-20 bg-salonLight border-t border-gray-100">
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12">
+            <!-- Operating Hours & Contact info -->
+            <div class="space-y-8">
+                <div>
+                    <span class="text-salonGold text-xs uppercase tracking-widest font-semibold">Hours & Reach</span>
+                    <h2 class="font-serif text-3xl text-salonDark mt-2">Find Us & Reach Out</h2>
+                    <p class="text-salonGray text-sm mt-2">We recommended booking 48 hours in advance for weekend sessions.</p>
+                </div>
+
+                <div class="space-y-4">
+                    <h4 class="font-serif text-lg font-bold">Operating Hours</h4>
+                    <ul class="space-y-2 text-sm text-salonGray">
+                        <li class="flex justify-between border-b border-gray-200/50 pb-2"><span>Monday - Friday</span> <span>09:00 AM - 07:00 PM</span></li>
+                        <li class="flex justify-between border-b border-gray-200/50 pb-2"><span>Saturday</span> <span>09:00 AM - 06:00 PM</span></li>
+                        <li class="flex justify-between"><span>Sunday</span> <span class="italic text-salonGold">Closed</span></li>
+                    </ul>
+                </div>
+
+                <div class="space-y-3 text-sm text-salonGray">
+                    <p class="flex items-center gap-3"><i class="fa-solid fa-location-dot text-salonGold"></i> 123 Luxury Boulevard, Suite 100, Beverly Hills, CA 90210</p>
+                    <p class="flex items-center gap-3"><i class="fa-solid fa-phone text-salonGold"></i> +1 (555) 123-4567</p>
+                    <p class="flex items-center gap-3"><i class="fa-solid fa-envelope text-salonGold"></i> appointments@luxeandcosalon.com</p>
+                </div>
+            </div>
+
+            <!-- Map Area placeholder -->
+            <div class="w-full h-80 md:h-auto min-h-[300px] bg-gray-200 rounded-3xl overflow-hidden shadow-sm relative">
+                <!-- Real Embed Map (Beverly Hills Placeholder, you can update with your business coordinate) -->
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d13217.47355938501!2d-118.41162468305881!3d34.07223528825838!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80c2bc04fe1458e3%3A0xb3fcab955835ea3!2sBeverly%20Hills%2C%20CA%2090210!5e0!3m2!1sen!2sus!4v1700000000000!5m2!1sen!2sus" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-salonDark text-white py-12">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-6">
+            <p class="text-xs text-gray-500">&copy; 2026 Luxe & Co. Salon. All Rights Reserved.</p>
+            <div class="flex gap-6">
+                <a href="#" class="text-gray-400 hover:text-salonGold transition-colors text-lg"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" class="text-gray-400 hover:text-salonGold transition-colors text-lg"><i class="fa-brands fa-facebook"></i></a>
+                <a href="#" class="text-gray-400 hover:text-salonGold transition-colors text-lg"><i class="fa-brands fa-pinterest"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interactive Booking Confirmation Modal (Hidden by default) -->
+    <div id="confirmationModal" class="fixed inset-0 bg-black/60 backdrop-blur-sm flex items-center justify-center p-4 z-50 hidden">
+        <div class="bg-white rounded-2xl max-w-md w-full p-8 shadow-2xl relative border border-gray-100">
+            <button id="closeModalBtn" class="absolute top-4 right-4 text-gray-400 hover:text-salonDark text-xl">&times;</button>
+            <div class="text-center">
+                <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <i class="fa-solid fa-calendar-check text-green-600 text-2xl"></i>
+                </div>
+                <h3 class="font-serif text-2xl text-salonDark font-semibold">Appointment Reserved</h3>
+                <p class="text-sm text-salonGray mt-2">Thank you! Your schedule preference has been provisionally saved.</p>
+            </div>
+            
+            <div class="bg-salonLight p-4 rounded-xl mt-6 space-y-2 text-sm text-salonDark">
+                <div class="flex justify-between">
+                    <span class="text-salonGray">Client Name:</span>
+                    <span id="modalName" class="font-semibold">-</span>
+                </div>
+                <div class="flex justify-between">
+                    <span class="text-salonGray">Date & Time:</span>
+                    <span id="modalDateTime" class="font-semibold">-</span>
+                </div>
+                <div class="flex justify-between">
+                    <span class="text-salonGray">Selected Service:</span>
+                    <span id="modalService" class="font-semibold">-</span>
+                </div>
+                <div class="flex justify-between">
+                    <span class="text-salonGray">Stylist Assigned:</span>
+                    <span id="modalStylist" class="font-semibold">-</span>
+                </div>
+                <div class="flex justify-between border-t border-gray-200/50 pt-2 font-bold text-salonGold">
+                    <span>Est. Price:</span>
+                    <span id="modalPrice">-</span>
+                </div>
+            </div>
+
+            <button id="modalDoneBtn" class="w-full bg-salonDark hover:bg-salonGold text-white hover:text-salonDark py-3 rounded-xl text-xs font-semibold uppercase tracking-widest mt-6 transition-all">
+                Close Window
+            </button>
+        </div>
+    </div>
+
+    <!-- JavaScript for Client-side Form and Price Automation -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const dateInput = document.getElementById('date');
+            const serviceSelect = document.getElementById('service');
+            const priceDisplay = document.getElementById('priceDisplay');
+            const form = document.getElementById('appointmentForm');
+
+            // Set the minimum selectable date to today to prevent past-date appointments
+            const today = new Date().toISOString().split('T')[0];
+            dateInput.min = today;
+
+            // Dynamically update price based on selected service dropdown
+            serviceSelect.addEventListener('change', () => {
+                const selectedOption = serviceSelect.options[serviceSelect.selectedIndex];
+                const price = selectedOption.getAttribute('data-price');
+                if (price) {
+                    priceDisplay.textContent = `$${parseFloat(price).toFixed(2)}`;
+                } else {
+                    priceDisplay.textContent = '$0.00';
+                }
+            });
+
+            // Form Submit handler
+            form.addEventListener('submit', (e) => {
+                e.preventDefault();
+
+                // Capture form values
+                const fullName = document.getElementById('fullName').value;
+                const phone = document.getElementById('phone').value;
+                const email = document.getElementById('email').value;
+                const serviceText = serviceSelect.options[serviceSelect.selectedIndex].text.split(' - ')[0];
+                const servicePrice = serviceSelect.options[serviceSelect.selectedIndex].getAttribute('data-price');
+                const stylistSelect = document.getElementById('stylist');
+                const stylistText = stylistSelect.options[stylistSelect.selectedIndex].text;
+                const date = dateInput.value;
+                const time = document.getElementById('time').value;
+
+                // Format Date for Display
+                const dateOptions = { weekday: 'short', year: 'numeric', month: 'short', day: 'numeric' };
+                const formattedDate = new Date(date).toLocaleDateString('en-US', dateOptions);
+
+                // Populate Confirmation Modal data
+                document.getElementById('modalName').textContent = fullName;
+                document.getElementById('modalDateTime').textContent = `${formattedDate} @ ${time}`;
+                document.getElementById('modalService').textContent = serviceText;
+                document.getElementById('modalStylist').textContent = stylistText;
+                document.getElementById('modalPrice').textContent = `$${parseFloat(servicePrice).toFixed(2)}`;
+
+                // Display Modal
+                const modal = document.getElementById('confirmationModal');
+                modal.classList.remove('hidden');
+
+                // Clear Form after successful setup
+                form.reset();
+                priceDisplay.textContent = '$0.00';
+            });
+
+            // Close Modal elements
+            const closeModal = () => {
+                document.getElementById('confirmationModal').classList.add('hidden');
+            };
+
+            document.getElementById('closeModalBtn').addEventListener('click', closeModal);
+            document.getElementById('modalDoneBtn').addEventListener('click', closeModal);
+        });
+    </script>
+</body>
+</html>
